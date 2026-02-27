@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Admin Panel</h1>
+</header>
+
+<div class="container" id="login-section">
+<h2>Login</h2>
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+
+<div class="container" id="admin-section" style="display:none;">
+<h2>Add Project</h2>
+<input type="text" id="title" placeholder="Project Title">
+<input type="text" id="description" placeholder="Description">
+<input type="text" id="link" placeholder="Project Link">
+<input type="text" id="image" placeholder="Image URL">
+<button onclick="addProject()">Add Project</button>
+
+<h2>All Projects</h2>
+<table>
+<thead>
+<tr><th>Title</th><th>Description</th><th>Link</th><th>Image</th><th>Actions</th></tr>
+</thead>
+<tbody id="project-table"></tbody>
+</table>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
